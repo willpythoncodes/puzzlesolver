@@ -1,0 +1,7 @@
+opencv-python>=4.5
+scikit-image>=0.19
+numpy>=1.21
+scipy>=1.7
+shapely>=2.0
+networkx>=3.0
+matplotlib>=3.5

@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Dataset directories
+dataset_run*
+dataset_test/
+test_output/
+
+# Result and temporary images
+real_result*.png
+result*.png
+test_puzzle_3x4.png
+
+# Evaluation reports
+evaluation_report.md
